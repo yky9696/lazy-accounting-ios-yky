@@ -6,13 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6A9B54E32FA4F700000851C9 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 6A9B54E12FA4F700000851C9 /* FirebaseAuth */; };
+		6A9B54E42FA4F700000851C9 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 6A9B54E22FA4F700000851C9 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		6A9B54C92FA4F635000851C9 /* 懒人记账.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "懒人记账.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6A9B54E52FA4F700000851C9 /* Exceptions for "懒人记账" folder in "懒人记账" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 6A9B54C82FA4F635000851C9 /* 懒人记账 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		6A9B54CB2FA4F635000851C9 /* 懒人记账 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6A9B54E52FA4F700000851C9 /* Exceptions for "懒人记账" folder in "懒人记账" target */,
+			);
 			path = "懒人记账";
 			sourceTree = "<group>";
 		};
@@ -23,6 +41,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6A9B54E32FA4F700000851C9 /* FirebaseAuth in Frameworks */,
+				6A9B54E42FA4F700000851C9 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +85,8 @@
 			);
 			name = "懒人记账";
 			packageProductDependencies = (
+				6A9B54E12FA4F700000851C9 /* FirebaseAuth */,
+				6A9B54E22FA4F700000851C9 /* FirebaseFirestore */,
 			);
 			productName = "懒人记账";
 			productReference = 6A9B54C92FA4F635000851C9 /* 懒人记账.app */;
@@ -94,6 +116,9 @@
 			);
 			mainGroup = 6A9B54C02FA4F635000851C9;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6A9B54E02FA4F700000851C9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 6A9B54CA2FA4F635000851C9 /* Products */;
 			projectDirPath = "";
@@ -177,7 +202,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -234,7 +259,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -251,19 +276,26 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZNB947V8V7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "懒人记账/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "懒人记账";
+				INFOPLIST_KEY_NSCameraUsageDescription = "懒人记账需要使用相机来拍摄小票和账单，以便自动识别消费信息";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "懒人记账需要使用麦克风来录制语音，以便语音记账";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "懒人记账需要访问相册来选取账单图片，以便自动识别消费信息";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "懒人记账需要语音识别功能来将语音转换为文字，以便语音记账";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.----";
+				PRODUCT_BUNDLE_IDENTIFIER = com.yuankaiyu.lazyaccounting;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -282,19 +314,26 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZNB947V8V7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "懒人记账/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "懒人记账";
+				INFOPLIST_KEY_NSCameraUsageDescription = "懒人记账需要使用相机来拍摄小票和账单，以便自动识别消费信息";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "懒人记账需要使用麦克风来录制语音，以便语音记账";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "懒人记账需要访问相册来选取账单图片，以便自动识别消费信息";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "懒人记账需要语音识别功能来将语音转换为文字，以便语音记账";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.----";
+				PRODUCT_BUNDLE_IDENTIFIER = com.yuankaiyu.lazyaccounting;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -328,6 +367,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6A9B54E02FA4F700000851C9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6A9B54E12FA4F700000851C9 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6A9B54E02FA4F700000851C9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		6A9B54E22FA4F700000851C9 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6A9B54E02FA4F700000851C9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 6A9B54C12FA4F635000851C9 /* Project object */;
 }

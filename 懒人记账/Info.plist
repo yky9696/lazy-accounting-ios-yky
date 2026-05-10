@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.69264380092-d3cuh972hgpoum6lptjkfgqt9jnov7r4</string>
+			</array>
+		</dict>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>懒人记账需要语音识别权限来听懂你的消费记录</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>懒人记账需要麦克风权限来录制你的语音输入</string>
+	<key>NSCameraUsageDescription</key>
+	<string>懒人记账需要相机权限来拍摄小票、账单等照片进行识别</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>懒人记账需要相册权限来选择小票、账单等照片进行识别</string>
+</dict>
+</plist>
